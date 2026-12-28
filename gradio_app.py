@@ -1332,7 +1332,7 @@ def _desc_kwargs() -> dict:
         project=PROJECT_DIR,
     )
 
-with gr.Blocks(title="Hunyuan3D 2.1") as demo:
+with gr.Blocks(title="Hunyuan3D 2.1", theme=gr.themes.Soft()) as demo:
     # Language state — stored as an internal code ("en"/"zh"/"ru").
     lang_state = gr.State(value=DEFAULT_LANG)
     # Mesh state — a Python dict held in memory between calls.
@@ -1617,5 +1617,4 @@ if __name__ == "__main__":
         server_port=port,
         inbrowser=True,
         show_error=True,
-        theme=gr.themes.Soft(),
     )
